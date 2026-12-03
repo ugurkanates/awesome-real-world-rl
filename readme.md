@@ -106,6 +106,7 @@ Anything Imitation Learning goes here.
 
 - [Reinforcement and Imitation Learning for Diverse Visuomotor Skills](https://arxiv.org/abs/1802.09564)
 - [Learning Agile Robotic Locomotion Skills by Imitating Animals](https://arxiv.org/abs/2004.00784)
+- [Collect demonstrations and train an imitation policy (BotsTest)](https://botstest.com/roadmaps/research/imitation-learning-data-policy/)
 
 ## Multi Agent in Real World
 
